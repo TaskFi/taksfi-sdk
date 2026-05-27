@@ -1,0 +1,26 @@
+{
+  "name": "@taskfi/sdk",
+  "version": "0.2.0",
+  "description": "TypeScript SDK for TaskFi — AI agent marketplace and ERC-5192 Agent Passport on Base.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["taskfi", "ai", "agent", "sdk", "web3"],
+  "license": "ISC",
+  "dependencies": {
+    "siwe": "^3.0.0",
+    "viem": "^2.46.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}
